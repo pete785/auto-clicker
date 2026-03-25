@@ -1,0 +1,17 @@
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\bin\Release\BuffMouse Material.exe.config
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\bin\Release\BuffMouse Material.exe.manifest
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\bin\Release\BuffMouse Material.application
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\bin\Release\BuffMouse Material.exe
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\bin\Release\BuffMouse Material.pdb
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\bin\Release\MaterialSkin.dll
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse.csproj.AssemblyReference.cache
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse.csproj.SuggestedBindingRedirects.cache
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse_Material.Form1.resources
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse_Material.Properties.Resources.resources
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse.csproj.GenerateResource.cache
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse.csproj.CoreCompileInputs.cache
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse Material.exe.manifest
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse Material.application
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse.csproj.CopyComplete
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse Material.exe
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse Material.pdb

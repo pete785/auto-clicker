@@ -1,0 +1,6 @@
+MainPackage=D:\vsprojs\BuffMouse Material\BuffMouseMSIX\bin\AnyCPU\Release\Upload\BuffMouseMSIX_2023.8.5.0_AnyCPU.msix
+SymbolPackage=D:\vsprojs\BuffMouse Material\BuffMouseMSIX\bin\AnyCPU\Release\Upload\BuffMouseMSIX_2023.8.5.0\BuffMouseMSIX_2023.8.5.0_AnyCPU.appxsym
+ResourcePack=D:\vsprojs\BuffMouse Material\BuffMouseMSIX\bin\AnyCPU\Release\Upload\BuffMouseMSIX_2023.8.5.0_scale-100.msix
+ResourcePack=D:\vsprojs\BuffMouse Material\BuffMouseMSIX\bin\AnyCPU\Release\Upload\BuffMouseMSIX_2023.8.5.0_scale-125.msix
+ResourcePack=D:\vsprojs\BuffMouse Material\BuffMouseMSIX\bin\AnyCPU\Release\Upload\BuffMouseMSIX_2023.8.5.0_scale-150.msix
+ResourcePack=D:\vsprojs\BuffMouse Material\BuffMouseMSIX\bin\AnyCPU\Release\Upload\BuffMouseMSIX_2023.8.5.0_scale-400.msix

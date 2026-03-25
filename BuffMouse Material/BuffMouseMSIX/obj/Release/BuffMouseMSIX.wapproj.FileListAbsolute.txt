@@ -1,0 +1,56 @@
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouseMSIX\bin\AnyCPU\Release\resources.pri
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouseMSIX\bin\AnyCPU\Release\AppxManifest.xml
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouseMSIX\bin\AnyCPU\Release\Upload\AppxManifest.xml
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouseMSIX\bin\AnyCPU\Release\BuffMouseMSIX.build.appxrecipe
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouseMSIX\bin\AnyCPU\Release\Upload\BuffMouseMSIX.build.appxrecipe
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouseMSIX\obj\Release\BuffMouseMSIX.wapproj.AssemblyReference.cache
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouseMSIX\obj\Release\BuffMouseMSIX.wapproj.CoreCompileInputs.cache
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouseMSIX\obj\Release\priconfig.xml
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouseMSIX\obj\Release\priconfig.xml.intermediate
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouseMSIX\obj\Release\unfiltered.layout.resfiles
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouseMSIX\obj\Release\unfiltered.layout.resfiles.intermediate
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouseMSIX\obj\Release\filtered.layout.resfiles
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouseMSIX\obj\Release\filtered.layout.resfiles.intermediate
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouseMSIX\obj\Release\excluded.layout.resfiles
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouseMSIX\obj\Release\excluded.layout.resfiles.intermediate
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouseMSIX\obj\Release\resources.resfiles
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouseMSIX\obj\Release\resources.resfiles.intermediate
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouseMSIX\obj\Release\pri.resfiles
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouseMSIX\obj\Release\pri.resfiles.intermediate
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouseMSIX\obj\Release\qualifiers.txt
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouseMSIX\obj\Release\qualifiers.txt.intermediate
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouseMSIX\obj\Release\MultipleQualifiersPerDimensionFound.txt
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouseMSIX\obj\Release\ProjectArchitectures.txt
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouseMSIX\obj\Release\BuffMouseMSIX.wapproj.LastBuild.txt
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouseMSIX\bin\AnyCPU\Release\BuffMouse Auto Clicker\MaterialSkin.dll
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouseMSIX\bin\AnyCPU\Release\BuffMouse Auto Clicker\BuffMouse.exe
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouseMSIX\bin\AnyCPU\Release\BuffMouse Auto Clicker\BuffMouse.exe.config
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouseMSIX\bin\AnyCPU\Release\BuffMouse Auto Clicker\BuffMouse.pdb
+D:\vsprojs\BuffMouse Material\BuffMouseMSIX\bin\AnyCPU\Release\BuffMouse Auto Clicker\MaterialSkin.dll
+D:\vsprojs\BuffMouse Material\BuffMouseMSIX\bin\AnyCPU\Release\BuffMouse Auto Clicker\BuffMouse.exe
+D:\vsprojs\BuffMouse Material\BuffMouseMSIX\bin\AnyCPU\Release\BuffMouse Auto Clicker\BuffMouse.exe.config
+D:\vsprojs\BuffMouse Material\BuffMouseMSIX\bin\AnyCPU\Release\BuffMouse Auto Clicker\BuffMouse.pdb
+D:\vsprojs\BuffMouse Material\BuffMouseMSIX\bin\AnyCPU\Release\resources.pri
+D:\vsprojs\BuffMouse Material\BuffMouseMSIX\bin\AnyCPU\Release\AppxManifest.xml
+D:\vsprojs\BuffMouse Material\BuffMouseMSIX\bin\AnyCPU\Release\Upload\AppxManifest.xml
+D:\vsprojs\BuffMouse Material\BuffMouseMSIX\bin\AnyCPU\Release\BuffMouseMSIX.build.appxrecipe
+D:\vsprojs\BuffMouse Material\BuffMouseMSIX\bin\AnyCPU\Release\Upload\BuffMouseMSIX.build.appxrecipe
+D:\vsprojs\BuffMouse Material\BuffMouseMSIX\obj\Release\BuffMouseMSIX.wapproj.AssemblyReference.cache
+D:\vsprojs\BuffMouse Material\BuffMouseMSIX\obj\Release\BuffMouseMSIX.wapproj.CoreCompileInputs.cache
+D:\vsprojs\BuffMouse Material\BuffMouseMSIX\obj\Release\priconfig.xml
+D:\vsprojs\BuffMouse Material\BuffMouseMSIX\obj\Release\priconfig.xml.intermediate
+D:\vsprojs\BuffMouse Material\BuffMouseMSIX\obj\Release\unfiltered.layout.resfiles
+D:\vsprojs\BuffMouse Material\BuffMouseMSIX\obj\Release\unfiltered.layout.resfiles.intermediate
+D:\vsprojs\BuffMouse Material\BuffMouseMSIX\obj\Release\filtered.layout.resfiles
+D:\vsprojs\BuffMouse Material\BuffMouseMSIX\obj\Release\filtered.layout.resfiles.intermediate
+D:\vsprojs\BuffMouse Material\BuffMouseMSIX\obj\Release\excluded.layout.resfiles
+D:\vsprojs\BuffMouse Material\BuffMouseMSIX\obj\Release\excluded.layout.resfiles.intermediate
+D:\vsprojs\BuffMouse Material\BuffMouseMSIX\obj\Release\resources.resfiles
+D:\vsprojs\BuffMouse Material\BuffMouseMSIX\obj\Release\resources.resfiles.intermediate
+D:\vsprojs\BuffMouse Material\BuffMouseMSIX\obj\Release\pri.resfiles
+D:\vsprojs\BuffMouse Material\BuffMouseMSIX\obj\Release\pri.resfiles.intermediate
+D:\vsprojs\BuffMouse Material\BuffMouseMSIX\obj\Release\qualifiers.txt
+D:\vsprojs\BuffMouse Material\BuffMouseMSIX\obj\Release\qualifiers.txt.intermediate
+D:\vsprojs\BuffMouse Material\BuffMouseMSIX\obj\Release\MultipleQualifiersPerDimensionFound.txt
+D:\vsprojs\BuffMouse Material\BuffMouseMSIX\obj\Release\ProjectArchitectures.txt
+D:\vsprojs\BuffMouse Material\BuffMouseMSIX\obj\Release\BuffMouseMSIX.wapproj.LastBuild.txt

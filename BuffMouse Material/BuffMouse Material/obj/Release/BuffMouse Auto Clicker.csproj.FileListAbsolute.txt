@@ -1,0 +1,62 @@
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\bin\Release\MaterialSkin.dll
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse Auto Clicker.csproj.AssemblyReference.cache
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse Auto Clicker.csproj.SuggestedBindingRedirects.cache
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse_Material.Form1.resources
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse_Material.Properties.Resources.resources
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse Auto Clicker.csproj.GenerateResource.cache
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse Auto Clicker.csproj.CoreCompileInputs.cache
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse Auto Clicker.csproj.CopyComplete
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\bin\Release\BuffMouse.exe.config
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\bin\Release\BuffMouse.exe.manifest
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\bin\Release\BuffMouse.application
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\bin\Release\BuffMouse.exe
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\bin\Release\BuffMouse.pdb
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse.exe.manifest
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse.application
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse.exe
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse.pdb
+C:\Users\peteo\source\repos\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse_Material.Form2.resources
+D:\vsprojs\BuffMouse Material\BuffMouse Material\bin\Release\BuffMouse.exe.config
+D:\vsprojs\BuffMouse Material\BuffMouse Material\bin\Release\BuffMouse.exe.manifest
+D:\vsprojs\BuffMouse Material\BuffMouse Material\bin\Release\BuffMouse.application
+D:\vsprojs\BuffMouse Material\BuffMouse Material\bin\Release\BuffMouse.exe
+D:\vsprojs\BuffMouse Material\BuffMouse Material\bin\Release\BuffMouse.pdb
+D:\vsprojs\BuffMouse Material\BuffMouse Material\bin\Release\MaterialSkin.dll
+D:\vsprojs\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse Auto Clicker.csproj.AssemblyReference.cache
+D:\vsprojs\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse Auto Clicker.csproj.SuggestedBindingRedirects.cache
+D:\vsprojs\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse_Material.Form1.resources
+D:\vsprojs\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse_Material.Form2.resources
+D:\vsprojs\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse_Material.Properties.Resources.resources
+D:\vsprojs\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse Auto Clicker.csproj.GenerateResource.cache
+D:\vsprojs\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse Auto Clicker.csproj.CoreCompileInputs.cache
+D:\vsprojs\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse.exe.manifest
+D:\vsprojs\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse.application
+D:\vsprojs\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse Auto Clicker.csproj.CopyComplete
+D:\vsprojs\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse.exe
+D:\vsprojs\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse.pdb
+C:\Users\peteo\OneDrive\Documents\vsprojs\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse Auto Clicker.csproj.AssemblyReference.cache
+C:\Users\peteo\OneDrive\Documents\vsprojs\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse_Material.Form1.resources
+C:\Users\peteo\OneDrive\Documents\vsprojs\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse_Material.Form2.resources
+C:\Users\peteo\OneDrive\Documents\vsprojs\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse_Material.Properties.Resources.resources
+C:\Users\peteo\OneDrive\Documents\vsprojs\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse Auto Clicker.csproj.GenerateResource.cache
+C:\Users\peteo\OneDrive\Documents\vsprojs\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse Auto Clicker.csproj.CoreCompileInputs.cache
+C:\Users\peteo\OneDrive\Documents\vsprojs\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse.exe
+C:\Users\peteo\OneDrive\Documents\vsprojs\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse.pdb
+C:\Users\peteo\OneDrive\Documents\vsprojs\BuffMouse Material\BuffMouse Material\bin\Release\BuffMouse.exe.config
+C:\Users\peteo\OneDrive\Documents\vsprojs\BuffMouse Material\BuffMouse Material\bin\Release\BuffMouse.exe.manifest
+C:\Users\peteo\OneDrive\Documents\vsprojs\BuffMouse Material\BuffMouse Material\bin\Release\BuffMouse.application
+C:\Users\peteo\OneDrive\Documents\vsprojs\BuffMouse Material\BuffMouse Material\bin\Release\BuffMouse.exe
+C:\Users\peteo\OneDrive\Documents\vsprojs\BuffMouse Material\BuffMouse Material\bin\Release\BuffMouse.pdb
+C:\Users\peteo\OneDrive\Documents\vsprojs\BuffMouse Material\BuffMouse Material\bin\Release\MaterialSkin.dll
+C:\Users\peteo\OneDrive\Documents\vsprojs\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse.exe.manifest
+C:\Users\peteo\OneDrive\Documents\vsprojs\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse.application
+C:\Users\peteo\OneDrive\Documents\vsprojs\BuffMouse Material\BuffMouse Material\obj\Release\BuffMous.7C1863DB.Up2Date
+C:\Users\peteo\OneDrive\Documents\GitHub\auto-clicker\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse Auto Clicker.csproj.AssemblyReference.cache
+C:\Users\peteo\OneDrive\Documents\GitHub\auto-clicker\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse.exe.config
+C:\Users\peteo\OneDrive\Documents\GitHub\auto-clicker\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse_Material.Form1.resources
+C:\Users\peteo\OneDrive\Documents\GitHub\auto-clicker\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse_Material.Form2.resources
+C:\Users\peteo\OneDrive\Documents\GitHub\auto-clicker\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse_Material.Properties.Resources.resources
+C:\Users\peteo\OneDrive\Documents\GitHub\auto-clicker\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse Auto Clicker.csproj.GenerateResource.cache
+C:\Users\peteo\OneDrive\Documents\GitHub\auto-clicker\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse Auto Clicker.csproj.CoreCompileInputs.cache
+C:\Users\peteo\OneDrive\Documents\GitHub\auto-clicker\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse.exe
+C:\Users\peteo\OneDrive\Documents\GitHub\auto-clicker\BuffMouse Material\BuffMouse Material\obj\Release\BuffMouse.pdb
